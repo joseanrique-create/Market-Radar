@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-03T21:17:13Z",
+  "actualizado": "2026-12-04T10:53:11Z",
   "nivel": "rojo",
   "colores": {
     "dd_sp": "amarillo",
     "ma200_sp": "verde",
     "dd_ndx": "rojo",
-    "vix": "verde",
-    "term": "verde",
+    "vix": "amarillo",
+    "term": "amarillo",
     "spread_hy": "verde",
     "curva": "verde",
     "sahm": "verde"
@@ -15,8 +15,8 @@
     "dd_sp": -5.281415564901614,
     "ma200_sp": 0.5552613644138171,
     "dd_ndx": -10.241996867616454,
-    "vix": 18.3700008392334,
-    "term": 1.9299983978271484,
+    "vix": 20.459999084472656,
+    "term": -0.14999961853027344,
     "spread_hy": 348.0,
     "curva": 0.20999999999999996,
     "sahm": 0.0
@@ -25,7 +25,7 @@
     "sp500": 7405.97998046875,
     "sp500_fecha": "2026-12-03",
     "t10": 5.07,
-    "usdclp": 1029.469970703125,
+    "usdclp": 1032.0999755859375,
     "usdclp_max52": 1040.6700439453125
   }
 }
