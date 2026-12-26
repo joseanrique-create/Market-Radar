@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T02:02:01Z",
+  "actualizado": "2026-12-26T01:58:02Z",
   "nivel": "amarillo",
   "colores": {
     "dd_sp": "verde",
@@ -8,8 +8,8 @@
     "vix": "verde",
     "term": "verde",
     "spread_hy": "amarillo",
-    "curva": "sindato",
-    "sahm": "sindato"
+    "curva": "verde",
+    "sahm": "verde"
   },
   "valores": {
     "dd_sp": -4.962315704030851,
@@ -18,12 +18,13 @@
     "vix": 14.819999694824219,
     "term": 3.8899993896484375,
     "spread_hy": 355.0,
-    "curva": null,
-    "sahm": null
+    "curva": 0.16999999999999993,
+    "sahm": -0.03
   },
   "contexto": {
     "sp500": 7430.93017578125,
     "sp500_fecha": "2026-12-24",
+    "t10": 5.02,
     "usdclp": 1013.4299926757812,
     "usdclp_max52": 1040.6700439453125
   }
